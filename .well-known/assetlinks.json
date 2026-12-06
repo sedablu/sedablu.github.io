@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.sedablu.catatankerja",
+        "sha256_cert_fingerprints": ["70:CC:3D:D7:C6:A4:C1:28:E2:76:73:1E:8A:2D:4E:26:36:E0:A2:E8:F7:AC:85:E9:F4:19:B4:8F:99:63:D1:5C"]
+      }
+    }]
